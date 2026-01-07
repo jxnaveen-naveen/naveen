@@ -1,0 +1,18 @@
+<html>
+<head>
+<title> Python Functions</title>
+<body>
+<h1>Python Functions</h1>
+<h2> A function is a block of code that performs a specific task</h2>
+
+<p style="color:blue;font-size:30px;font-family:arial;"> to create a program to make a circle and color it. We can create two functions to solve this problem:
+
+function to create a circle
+<br><br>
+function to color the shape
+<hr>
+Dividing a complex problem into smaller<mark> chunks makes</mark> our program <del>easy</del> to <sub>understand</sub> <sup> and </sup>reuse.
+</p>
+<body>
+</head>
+</html>
